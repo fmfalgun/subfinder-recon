@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T18:25:27Z",
+  "generated_at": "2026-12-01T20:26:24Z",
   "total_domains": 1,
   "total_scans": 1,
   "domains": [
@@ -8,9 +8,9 @@
       "display_name": "fmfalgun",
       "display_loc": "Chennai, India",
       "queried_at": "2026-12-01T18:25:27Z",
-      "last_refreshed": "2026-12-01T18:25:27Z",
+      "last_refreshed": "2026-12-01T20:26:24Z",
       "subdomain_count": 349,
-      "source_count": 5,
+      "source_count": 6,
       "unique_ips": 0,
       "wildcard_count": 0
     }
