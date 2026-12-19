@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T07:36:59Z",
+  "generated_at": "2026-12-19T07:18:32Z",
   "total_domains": 1,
   "total_scans": 1,
   "domains": [
@@ -7,10 +7,10 @@
       "domain": "nmap.org",
       "display_name": "fmfalgun",
       "display_loc": "Chennai, India",
-      "queried_at": "2026-12-18T07:36:59Z",
-      "last_refreshed": "2026-12-18T07:36:59Z",
-      "subdomain_count": 350,
-      "source_count": 7,
+      "queried_at": "2026-12-19T07:18:32Z",
+      "last_refreshed": "2026-12-19T07:18:32Z",
+      "subdomain_count": 35,
+      "source_count": 4,
       "unique_ips": 0,
       "wildcard_count": 0
     }
